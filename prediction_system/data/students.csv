@@ -1,0 +1,1001 @@
+student_id,department,previous_attendance,current_attendance,previous_assignments,current_assignments,previous_marks,current_marks,support_request
+STU0001,Business Administration,74.49,67.99,71.93,69.14,70.04,64.75,False
+STU0002,Mathematics,88.19,86.0,86.35,86.94,84.78,84.95,False
+STU0003,Civil Engineering,78.57,80.63,82.44,82.67,75.54,73.43,False
+STU0004,Mathematics,91.75,97.62,77.36,72.81,82.34,85.43,False
+STU0005,Physics,74.86,80.32,83.14,82.21,76.9,78.18,False
+STU0006,Biotechnology,60.14,87.04,31.11,25.79,84.01,70.18,False
+STU0007,Computer Science,69.8,67.58,73.51,76.99,70.68,65.67,False
+STU0008,Electrical Engineering,73.7,75.08,84.16,76.96,80.83,74.92,False
+STU0009,Business Administration,79.13,39.73,77.45,69.59,78.76,73.75,False
+STU0010,Civil Engineering,88.76,82.18,86.85,88.46,85.97,56.15,False
+STU0011,Electrical Engineering,84.86,77.79,82.05,77.48,80.19,81.69,False
+STU0012,Electrical Engineering,92.09,53.26,87.86,44.25,85.88,60.87,False
+STU0013,Computer Science,82.73,85.49,83.11,74.81,80.85,77.88,False
+STU0014,Mechanical Engineering,77.87,52.4,82.16,83.1,77.32,69.34,False
+STU0015,Mathematics,100.0,66.22,89.4,89.67,89.87,81.35,False
+STU0016,Computer Science,71.35,75.62,75.22,84.57,75.93,73.02,False
+STU0017,Mathematics,50.0,51.1,65.05,75.66,59.91,58.15,True
+STU0018,Electrical Engineering,76.64,80.1,74.04,70.5,72.9,77.28,False
+STU0019,Mathematics,91.27,96.23,84.77,54.63,80.28,76.89,False
+STU0020,Electrical Engineering,93.03,88.14,82.24,76.85,89.15,91.25,False
+STU0021,Mathematics,84.54,86.32,77.96,81.42,80.89,80.74,False
+STU0022,Business Administration,88.87,88.54,87.39,85.97,85.14,83.24,False
+STU0023,Mathematics,94.7,95.64,84.59,90.99,88.56,85.75,False
+STU0024,Computer Science,30.81,26.46,50.47,88.2,90.25,91.98,True
+STU0025,Mathematics,77.3,72.31,81.0,94.64,78.01,82.94,False
+STU0026,Electrical Engineering,93.43,87.43,83.53,90.67,87.18,67.39,False
+STU0027,Electrical Engineering,91.8,51.9,87.85,82.85,86.53,81.06,False
+STU0028,Computer Science,80.71,81.04,80.16,84.76,79.43,79.74,False
+STU0029,Physics,94.69,99.74,89.78,90.95,86.66,82.25,False
+STU0030,Biotechnology,84.58,85.43,75.28,77.5,78.2,79.63,False
+STU0031,Physics,71.18,77.07,73.3,76.82,73.89,70.11,False
+STU0032,Business Administration,75.58,41.28,82.74,76.19,75.71,75.83,False
+STU0033,Mechanical Engineering,75.58,71.89,80.13,80.19,75.03,74.1,False
+STU0034,Electrical Engineering,77.42,76.07,80.78,76.71,76.42,78.2,False
+STU0035,Civil Engineering,69.9,70.11,75.19,69.9,68.22,48.74,False
+STU0036,Mechanical Engineering,30.44,34.0,51.44,82.61,90.23,89.81,False
+STU0037,Physics,80.85,83.66,80.72,83.18,76.45,77.65,False
+STU0038,Physics,68.39,63.15,71.85,69.22,70.06,64.0,False
+STU0039,Business Administration,76.02,79.24,79.42,82.93,76.93,81.25,False
+STU0040,Business Administration,84.58,78.76,84.18,95.3,82.15,75.32,False
+STU0041,Biotechnology,80.46,76.88,77.52,79.04,78.48,82.03,False
+STU0042,Biotechnology,76.99,48.93,81.23,44.98,82.18,62.21,False
+STU0043,Computer Science,86.69,53.68,83.51,45.0,82.26,61.48,False
+STU0044,Business Administration,80.0,77.56,76.68,38.17,82.06,73.07,False
+STU0045,Mathematics,81.37,80.65,83.73,80.3,84.85,81.73,False
+STU0046,Mathematics,75.14,71.63,69.67,71.28,69.5,67.99,False
+STU0047,Business Administration,86.76,85.32,91.66,94.12,80.71,79.73,False
+STU0048,Physics,88.47,54.53,88.96,88.59,87.93,85.71,False
+STU0049,Business Administration,90.01,91.84,88.07,85.85,88.4,92.04,False
+STU0050,Civil Engineering,85.99,82.24,89.17,92.08,84.72,80.58,False
+STU0051,Civil Engineering,83.3,77.19,83.14,74.51,83.9,84.0,False
+STU0052,Biotechnology,35.32,37.61,51.17,85.62,94.92,95.59,False
+STU0053,Physics,71.23,72.85,72.04,65.32,70.55,46.26,False
+STU0054,Mechanical Engineering,92.54,92.95,94.07,90.13,89.63,89.25,False
+STU0055,Electrical Engineering,95.81,95.64,92.93,89.13,88.94,94.14,False
+STU0056,Biotechnology,98.57,98.36,88.7,87.92,84.53,83.31,False
+STU0057,Mathematics,78.37,73.11,77.17,47.0,75.11,72.82,False
+STU0058,Civil Engineering,90.64,88.9,79.6,81.46,84.72,85.36,False
+STU0059,Biotechnology,98.0,100.0,95.72,98.14,92.84,97.49,True
+STU0060,Computer Science,85.24,92.59,84.24,85.19,76.22,76.26,False
+STU0061,Electrical Engineering,92.68,95.15,84.23,44.53,85.17,84.17,False
+STU0062,Physics,94.48,93.41,93.85,91.5,92.83,85.42,False
+STU0063,Business Administration,96.29,97.18,92.32,92.51,88.74,96.87,False
+STU0064,Mathematics,81.32,75.16,81.33,86.77,82.1,89.26,False
+STU0065,Mechanical Engineering,86.56,90.19,91.14,88.4,85.42,86.92,False
+STU0066,Electrical Engineering,79.85,82.85,81.45,87.86,81.13,82.12,False
+STU0067,Physics,89.05,91.44,85.21,87.81,89.52,92.34,False
+STU0068,Physics,79.52,72.93,82.22,84.99,78.16,74.0,False
+STU0069,Physics,85.37,52.52,77.57,74.57,81.15,74.08,False
+STU0070,Electrical Engineering,88.92,91.04,90.51,93.35,84.89,59.06,False
+STU0071,Mathematics,82.47,83.27,77.74,75.72,80.56,84.31,False
+STU0072,Civil Engineering,80.74,87.23,84.31,80.61,80.45,76.34,False
+STU0073,Mathematics,81.71,82.64,80.47,83.64,78.6,69.24,False
+STU0074,Mathematics,90.72,89.34,81.51,74.02,79.75,81.93,False
+STU0075,Civil Engineering,70.18,70.66,73.99,85.21,68.05,63.9,False
+STU0076,Electrical Engineering,75.93,46.92,69.49,61.43,76.97,73.28,False
+STU0077,Physics,62.45,63.81,68.89,26.66,67.44,66.84,False
+STU0078,Civil Engineering,87.53,90.09,82.58,83.78,78.82,54.21,False
+STU0079,Civil Engineering,86.14,82.33,74.81,88.58,79.96,81.58,False
+STU0080,Biotechnology,94.39,93.13,87.59,88.94,85.1,90.39,False
+STU0081,Physics,94.63,100.0,87.22,84.23,86.8,81.42,False
+STU0082,Mechanical Engineering,85.04,84.35,81.45,75.5,79.24,78.39,False
+STU0083,Physics,94.62,92.32,90.04,94.84,88.39,89.12,False
+STU0084,Civil Engineering,82.72,78.95,79.83,73.72,78.07,74.09,False
+STU0085,Computer Science,80.97,80.61,80.33,73.4,81.41,80.44,False
+STU0086,Electrical Engineering,91.41,65.45,80.09,46.9,83.56,65.1,False
+STU0087,Civil Engineering,70.27,38.33,82.73,78.96,77.78,74.26,True
+STU0088,Biotechnology,97.86,100.0,87.87,89.1,86.65,85.54,False
+STU0089,Business Administration,66.94,59.86,68.11,64.58,72.43,71.81,False
+STU0090,Mechanical Engineering,90.91,83.1,86.93,88.74,85.03,82.07,False
+STU0091,Civil Engineering,76.97,76.76,68.2,62.12,74.99,78.14,False
+STU0092,Mechanical Engineering,81.32,80.65,75.04,78.35,77.85,77.14,False
+STU0093,Electrical Engineering,67.6,69.47,68.75,65.71,67.25,67.53,False
+STU0094,Biotechnology,78.11,50.31,81.47,42.78,77.19,47.66,False
+STU0095,Mathematics,84.8,83.15,81.6,76.76,79.44,77.54,False
+STU0096,Mechanical Engineering,79.82,80.97,83.61,76.64,80.2,79.82,False
+STU0097,Business Administration,70.04,74.82,75.05,78.14,74.04,76.29,False
+STU0098,Civil Engineering,89.95,91.5,85.08,81.95,87.21,95.14,False
+STU0099,Electrical Engineering,89.71,90.73,78.96,77.85,77.29,83.32,False
+STU0100,Biotechnology,94.69,94.66,91.22,93.21,88.22,89.47,False
+STU0101,Mechanical Engineering,93.78,94.82,83.4,79.66,84.41,88.67,False
+STU0102,Mathematics,76.89,80.84,84.57,82.77,75.19,71.87,False
+STU0103,Civil Engineering,87.04,61.19,87.4,46.19,84.88,55.07,False
+STU0104,Computer Science,80.47,76.64,80.48,78.91,79.28,80.06,False
+STU0105,Mathematics,70.51,66.74,74.6,75.08,71.43,71.89,False
+STU0106,Mathematics,82.09,48.12,87.07,41.23,83.98,57.47,True
+STU0107,Business Administration,91.33,87.39,82.86,79.5,84.09,86.67,False
+STU0108,Biotechnology,82.72,84.4,82.22,36.21,77.86,80.1,False
+STU0109,Mechanical Engineering,85.98,85.65,84.95,86.44,84.13,80.78,False
+STU0110,Electrical Engineering,73.05,81.36,73.81,68.41,74.93,71.73,False
+STU0111,Electrical Engineering,80.85,39.23,83.47,53.78,81.37,52.33,False
+STU0112,Mathematics,88.33,87.74,85.6,86.88,85.0,83.77,False
+STU0113,Electrical Engineering,83.0,79.71,78.56,76.44,82.02,81.76,False
+STU0114,Biotechnology,98.35,94.36,90.7,59.06,87.34,81.94,False
+STU0115,Electrical Engineering,36.45,36.37,50.74,90.31,91.62,92.94,False
+STU0116,Business Administration,82.21,73.18,82.79,90.18,83.34,84.65,False
+STU0117,Mechanical Engineering,91.86,91.91,92.31,89.89,90.83,92.47,False
+STU0118,Business Administration,69.88,43.39,72.17,74.26,75.16,69.47,True
+STU0119,Computer Science,86.53,87.59,85.42,92.74,80.93,83.04,False
+STU0120,Biotechnology,60.67,84.34,22.39,15.71,82.8,71.66,False
+STU0121,Computer Science,95.85,89.59,85.24,88.57,86.92,91.6,False
+STU0122,Physics,32.93,34.31,50.13,89.31,90.28,90.04,False
+STU0123,Mathematics,94.57,94.43,87.06,90.1,85.77,93.17,False
+STU0124,Business Administration,89.1,88.19,90.85,86.65,82.01,84.82,False
+STU0125,Physics,86.11,77.68,82.32,73.44,81.46,76.61,False
+STU0126,Mathematics,40.16,43.16,46.27,78.74,92.89,94.26,False
+STU0127,Mechanical Engineering,74.59,79.73,73.64,75.82,72.23,67.73,False
+STU0128,Biotechnology,87.09,88.48,89.45,86.0,87.35,95.24,False
+STU0129,Civil Engineering,81.38,85.31,79.5,76.1,75.24,67.83,False
+STU0130,Mathematics,93.02,67.41,88.82,82.71,87.3,84.64,True
+STU0131,Mathematics,89.1,90.55,79.42,80.96,80.48,81.31,False
+STU0132,Physics,73.19,70.09,77.01,83.62,77.2,48.44,False
+STU0133,Civil Engineering,81.65,87.49,84.13,88.36,77.54,76.11,False
+STU0134,Mechanical Engineering,97.79,99.63,90.91,88.73,85.52,85.32,False
+STU0135,Mechanical Engineering,77.88,78.66,76.68,82.55,79.31,77.49,False
+STU0136,Mechanical Engineering,77.78,36.41,80.94,70.79,86.12,83.93,False
+STU0137,Physics,86.21,86.15,89.27,83.45,83.0,90.12,False
+STU0138,Business Administration,71.26,69.05,72.71,75.49,70.61,72.63,True
+STU0139,Electrical Engineering,75.71,72.17,83.97,80.92,79.54,74.8,False
+STU0140,Civil Engineering,87.57,91.29,82.18,84.08,83.06,86.2,False
+STU0141,Mechanical Engineering,86.18,88.86,85.68,77.91,81.72,81.09,False
+STU0142,Business Administration,87.57,91.63,90.98,84.79,83.89,82.94,False
+STU0143,Civil Engineering,71.07,72.59,76.41,76.3,75.09,71.79,False
+STU0144,Mathematics,84.05,86.16,72.3,76.91,81.12,75.91,False
+STU0145,Computer Science,75.5,73.42,83.05,83.88,81.71,82.66,False
+STU0146,Physics,77.76,77.49,88.72,90.88,80.74,76.82,False
+STU0147,Computer Science,87.72,89.62,83.68,77.14,83.46,77.47,False
+STU0148,Civil Engineering,78.54,76.96,78.12,80.91,78.21,75.08,True
+STU0149,Electrical Engineering,82.11,80.24,77.11,81.55,77.74,82.87,False
+STU0150,Biotechnology,77.9,76.8,76.88,71.43,72.15,67.96,False
+STU0151,Biotechnology,80.24,80.6,81.26,79.34,82.45,88.3,False
+STU0152,Mechanical Engineering,83.09,82.96,75.37,78.24,79.62,77.01,False
+STU0153,Civil Engineering,84.72,79.42,78.1,72.37,77.68,72.12,False
+STU0154,Business Administration,73.47,69.14,77.83,73.12,74.14,79.8,False
+STU0155,Civil Engineering,77.25,71.24,83.53,87.13,75.73,69.14,False
+STU0156,Computer Science,92.85,89.83,87.41,84.99,85.97,85.72,False
+STU0157,Mechanical Engineering,87.45,86.71,86.72,90.09,81.54,84.71,False
+STU0158,Business Administration,68.03,67.56,71.27,67.33,65.26,69.72,True
+STU0159,Electrical Engineering,100.0,100.0,90.91,91.88,91.4,91.27,False
+STU0160,Business Administration,97.21,98.26,89.28,91.73,89.62,87.43,False
+STU0161,Mechanical Engineering,78.55,85.09,78.21,81.12,70.13,69.67,False
+STU0162,Biotechnology,89.85,95.47,86.79,85.11,86.42,91.97,False
+STU0163,Mechanical Engineering,81.87,91.76,79.38,81.88,78.67,68.17,False
+STU0164,Biotechnology,74.5,69.89,75.61,71.46,74.32,52.62,False
+STU0165,Mathematics,86.31,87.05,85.29,89.64,81.83,75.5,False
+STU0166,Electrical Engineering,85.3,82.59,78.78,81.03,81.17,75.91,False
+STU0167,Mechanical Engineering,98.7,100.0,91.96,88.89,90.65,89.08,False
+STU0168,Computer Science,77.53,51.38,74.3,72.66,78.59,79.58,True
+STU0169,Electrical Engineering,76.59,74.25,79.0,83.39,77.23,76.78,False
+STU0170,Computer Science,75.93,81.29,75.43,75.25,75.64,67.76,False
+STU0171,Physics,81.21,86.53,87.95,88.0,83.83,89.28,False
+STU0172,Physics,93.65,97.1,84.99,73.67,83.88,83.37,False
+STU0173,Physics,86.85,51.15,93.31,92.67,84.02,85.08,False
+STU0174,Physics,85.38,82.76,76.63,72.45,80.1,74.33,False
+STU0175,Business Administration,75.09,77.02,78.82,76.46,75.9,75.83,False
+STU0176,Electrical Engineering,93.42,95.9,90.91,90.46,87.46,89.34,False
+STU0177,Civil Engineering,86.93,82.59,85.71,55.83,80.27,72.04,False
+STU0178,Electrical Engineering,81.04,56.32,79.03,77.43,83.87,83.12,False
+STU0179,Mathematics,97.82,100.0,91.68,86.17,95.68,95.48,False
+STU0180,Civil Engineering,77.97,82.67,78.99,83.31,75.8,72.76,False
+STU0181,Civil Engineering,92.21,59.28,92.47,84.49,91.22,91.12,False
+STU0182,Biotechnology,81.29,84.85,79.89,88.55,75.57,77.36,False
+STU0183,Electrical Engineering,94.83,56.62,84.13,44.24,86.18,65.89,False
+STU0184,Electrical Engineering,81.32,74.8,85.54,82.57,80.44,74.79,False
+STU0185,Mechanical Engineering,73.75,78.08,74.04,78.93,74.45,76.86,False
+STU0186,Computer Science,84.69,81.51,83.0,82.61,81.74,56.86,False
+STU0187,Computer Science,85.86,86.46,77.16,81.16,78.62,77.13,False
+STU0188,Civil Engineering,74.62,71.26,80.11,84.11,76.03,77.16,False
+STU0189,Physics,72.42,71.08,76.65,74.24,74.01,73.84,False
+STU0190,Electrical Engineering,81.05,82.75,80.6,85.23,79.85,85.57,False
+STU0191,Biotechnology,82.24,52.88,83.08,79.2,79.51,75.65,False
+STU0192,Electrical Engineering,94.45,94.8,83.97,81.45,85.02,87.6,False
+STU0193,Electrical Engineering,85.42,85.97,85.64,84.38,80.99,83.84,False
+STU0194,Mechanical Engineering,88.17,91.28,84.94,86.03,80.87,84.8,False
+STU0195,Business Administration,33.62,34.78,46.98,77.94,90.6,88.77,False
+STU0196,Biotechnology,57.02,85.42,33.74,32.94,81.58,68.09,False
+STU0197,Electrical Engineering,66.82,61.96,78.57,80.96,73.53,72.48,False
+STU0198,Business Administration,36.42,34.91,59.28,91.11,91.71,92.45,False
+STU0199,Civil Engineering,71.28,75.11,67.1,63.9,73.55,68.81,False
+STU0200,Electrical Engineering,84.53,88.93,86.35,94.12,83.54,84.06,False
+STU0201,Biotechnology,78.1,76.8,80.2,78.19,77.75,50.65,False
+STU0202,Business Administration,67.42,69.26,70.88,73.42,71.89,78.46,False
+STU0203,Computer Science,75.55,63.81,77.14,47.31,72.95,71.75,False
+STU0204,Civil Engineering,68.06,70.98,76.08,72.81,70.05,69.65,False
+STU0205,Civil Engineering,86.07,79.19,92.58,96.51,81.43,75.69,False
+STU0206,Mathematics,81.52,80.61,83.12,81.57,80.42,77.52,False
+STU0207,Electrical Engineering,88.07,93.27,80.03,77.05,80.52,60.21,False
+STU0208,Physics,91.16,92.71,89.6,89.98,83.61,86.26,False
+STU0209,Business Administration,89.52,88.54,89.84,92.88,85.54,87.98,False
+STU0210,Mechanical Engineering,70.35,69.68,84.05,85.97,72.38,74.04,False
+STU0211,Civil Engineering,77.88,42.3,80.36,85.71,79.16,77.89,False
+STU0212,Physics,70.79,38.05,70.95,43.56,71.7,51.46,True
+STU0213,Electrical Engineering,86.91,84.86,86.23,86.59,78.99,82.63,True
+STU0214,Biotechnology,78.78,78.03,72.01,76.84,72.67,68.49,False
+STU0215,Mathematics,85.32,90.21,82.42,83.78,84.45,83.74,False
+STU0216,Biotechnology,80.41,86.01,79.47,73.15,75.64,77.05,False
+STU0217,Computer Science,83.87,84.26,80.27,88.56,83.25,85.22,False
+STU0218,Electrical Engineering,91.43,87.98,86.7,83.96,80.78,86.5,False
+STU0219,Electrical Engineering,95.45,89.57,91.58,49.49,86.15,84.28,False
+STU0220,Electrical Engineering,87.2,88.41,84.2,87.59,87.31,86.38,False
+STU0221,Physics,93.69,85.83,92.56,90.48,93.53,73.06,False
+STU0222,Computer Science,87.57,89.95,90.37,94.58,86.29,88.08,True
+STU0223,Business Administration,75.32,74.58,83.86,82.54,76.22,80.43,False
+STU0224,Physics,85.44,88.31,86.35,84.13,79.36,54.07,False
+STU0225,Physics,43.59,42.17,57.67,87.72,89.58,88.74,False
+STU0226,Business Administration,42.97,39.37,45.99,83.32,90.26,93.2,False
+STU0227,Physics,79.13,56.81,76.11,81.2,79.24,78.75,False
+STU0228,Civil Engineering,85.62,76.61,79.22,79.91,80.66,84.37,False
+STU0229,Business Administration,79.73,80.18,69.81,68.76,74.1,70.24,False
+STU0230,Business Administration,83.22,88.42,83.71,83.44,81.45,83.72,False
+STU0231,Computer Science,92.61,92.15,87.19,91.07,87.72,83.12,False
+STU0232,Computer Science,77.04,76.95,83.22,79.89,76.82,57.88,False
+STU0233,Physics,63.81,94.89,34.88,34.58,76.16,64.41,False
+STU0234,Mechanical Engineering,78.24,77.02,75.79,68.31,79.86,73.77,False
+STU0235,Electrical Engineering,87.85,89.45,79.13,80.38,80.57,80.93,False
+STU0236,Business Administration,83.6,79.45,81.17,87.43,84.03,88.94,False
+STU0237,Business Administration,89.33,82.18,86.58,80.19,85.17,56.89,True
+STU0238,Business Administration,85.76,90.7,84.56,87.17,82.69,81.44,False
+STU0239,Physics,76.8,71.56,71.24,59.7,73.13,45.96,False
+STU0240,Mathematics,86.5,83.84,82.46,80.32,87.9,94.08,False
+STU0241,Physics,83.31,75.39,84.86,88.77,78.54,73.26,False
+STU0242,Biotechnology,99.01,98.2,85.29,87.19,90.31,86.61,False
+STU0243,Physics,76.9,77.08,76.33,72.49,79.53,78.27,False
+STU0244,Business Administration,87.52,95.53,79.79,83.2,79.99,78.67,False
+STU0245,Business Administration,85.79,84.01,86.29,94.18,84.65,88.56,False
+STU0246,Mathematics,76.08,76.97,83.67,86.52,76.66,78.07,False
+STU0247,Mathematics,80.71,85.15,87.72,85.89,83.4,86.8,True
+STU0248,Computer Science,82.69,81.53,81.37,85.47,79.69,85.27,False
+STU0249,Physics,76.94,42.94,75.32,29.2,70.8,51.46,False
+STU0250,Biotechnology,80.58,80.82,76.59,79.11,76.44,67.89,False
+STU0251,Physics,74.63,35.13,72.02,25.43,76.88,59.69,False
+STU0252,Biotechnology,86.95,85.08,74.43,70.18,80.72,81.18,False
+STU0253,Physics,85.27,85.68,86.36,85.2,75.44,74.55,False
+STU0254,Electrical Engineering,76.33,69.45,74.08,73.02,75.4,79.18,False
+STU0255,Mechanical Engineering,98.8,55.75,84.89,87.38,84.75,80.89,False
+STU0256,Mechanical Engineering,86.51,88.34,81.95,81.68,82.59,86.34,False
+STU0257,Electrical Engineering,85.76,82.84,77.32,70.99,81.97,90.19,False
+STU0258,Mechanical Engineering,82.52,77.02,85.89,82.05,84.64,84.67,False
+STU0259,Civil Engineering,86.94,49.9,87.57,47.26,85.19,64.54,True
+STU0260,Mechanical Engineering,93.21,90.52,92.82,90.24,89.92,97.33,True
+STU0261,Mechanical Engineering,91.03,88.74,82.36,93.42,84.46,85.01,False
+STU0262,Business Administration,96.83,99.17,89.74,98.8,86.59,86.31,False
+STU0263,Mathematics,87.65,89.76,89.27,88.1,83.14,81.14,False
+STU0264,Mechanical Engineering,100.0,98.58,86.39,82.39,85.78,82.52,False
+STU0265,Business Administration,90.28,90.09,84.63,79.8,87.5,86.62,False
+STU0266,Biotechnology,82.66,78.53,80.44,78.22,80.46,78.42,False
+STU0267,Biotechnology,69.11,69.71,72.59,71.97,74.38,80.85,True
+STU0268,Computer Science,70.79,70.81,76.44,77.06,71.93,69.17,False
+STU0269,Biotechnology,72.41,66.07,79.75,78.77,71.08,64.83,False
+STU0270,Computer Science,85.51,87.21,73.16,39.23,80.28,73.06,False
+STU0271,Mechanical Engineering,82.04,86.47,82.37,82.91,78.45,80.94,False
+STU0272,Electrical Engineering,84.17,84.11,85.81,40.98,80.11,74.59,True
+STU0273,Mathematics,72.19,71.76,74.61,76.14,68.68,59.34,False
+STU0274,Mechanical Engineering,68.51,70.35,75.31,71.68,74.67,77.05,False
+STU0275,Mathematics,79.1,78.64,79.63,81.93,72.74,79.16,False
+STU0276,Physics,82.76,84.2,81.29,73.3,79.65,75.74,False
+STU0277,Physics,97.03,100.0,85.08,79.9,83.03,84.61,False
+STU0278,Electrical Engineering,87.86,76.99,81.36,79.11,75.61,75.31,False
+STU0279,Computer Science,79.43,73.12,77.66,70.59,79.06,78.35,False
+STU0280,Mechanical Engineering,95.71,100.0,88.1,85.55,89.81,91.35,False
+STU0281,Mathematics,79.56,77.91,84.62,85.79,82.88,84.14,False
+STU0282,Mechanical Engineering,86.1,85.07,85.01,83.51,82.18,82.5,False
+STU0283,Biotechnology,74.57,80.54,80.35,80.03,75.75,76.87,False
+STU0284,Electrical Engineering,72.23,73.5,73.18,69.48,72.12,74.01,False
+STU0285,Mathematics,80.13,71.08,80.23,84.98,78.6,76.75,False
+STU0286,Business Administration,91.5,67.25,81.24,52.11,86.21,57.66,True
+STU0287,Business Administration,76.99,81.68,77.05,71.34,76.13,69.91,False
+STU0288,Mathematics,86.15,84.83,85.87,93.46,83.09,77.66,False
+STU0289,Physics,75.15,72.87,70.42,32.77,72.03,77.95,False
+STU0290,Electrical Engineering,70.51,74.9,73.55,73.23,80.39,80.97,True
+STU0291,Business Administration,99.97,100.0,92.09,90.56,92.5,95.95,False
+STU0292,Biotechnology,83.22,54.56,77.79,33.24,80.89,53.48,False
+STU0293,Mathematics,87.43,83.25,81.28,79.44,85.33,86.57,False
+STU0294,Civil Engineering,64.7,62.21,70.18,66.05,65.54,66.33,False
+STU0295,Electrical Engineering,76.53,73.8,78.14,78.18,78.93,79.58,False
+STU0296,Mathematics,78.63,80.55,79.46,77.47,76.6,74.65,False
+STU0297,Physics,82.62,81.8,82.36,81.76,80.97,80.63,True
+STU0298,Business Administration,84.24,44.75,84.37,73.35,83.99,82.97,False
+STU0299,Computer Science,85.52,88.07,84.6,79.78,84.31,93.38,True
+STU0300,Electrical Engineering,92.92,98.16,86.12,81.99,85.91,89.38,False
+STU0301,Civil Engineering,76.4,72.82,78.2,86.49,73.21,72.49,False
+STU0302,Biotechnology,79.73,72.01,84.44,96.46,79.13,81.44,False
+STU0303,Biotechnology,86.02,56.02,85.43,55.15,84.54,53.7,True
+STU0304,Mathematics,82.86,83.4,85.49,79.72,84.37,83.77,False
+STU0305,Computer Science,85.28,84.91,84.63,84.98,78.01,78.75,False
+STU0306,Civil Engineering,86.81,86.86,71.88,79.02,82.36,77.96,False
+STU0307,Biotechnology,71.47,71.19,64.57,62.9,69.02,70.61,False
+STU0308,Physics,81.34,77.8,80.53,82.54,76.45,56.95,False
+STU0309,Mechanical Engineering,87.98,88.73,92.68,90.36,82.04,84.24,False
+STU0310,Physics,78.13,38.96,75.79,72.34,77.88,77.13,False
+STU0311,Computer Science,76.11,74.49,84.53,81.9,78.72,81.6,False
+STU0312,Mechanical Engineering,77.39,81.07,83.79,78.88,81.46,80.24,False
+STU0313,Mathematics,89.04,90.66,90.06,83.34,86.52,67.68,False
+STU0314,Mathematics,79.16,79.3,79.86,76.37,77.3,78.43,False
+STU0315,Physics,80.47,51.94,79.79,81.97,81.42,78.29,False
+STU0316,Business Administration,75.67,72.46,71.89,75.46,72.81,52.18,False
+STU0317,Business Administration,80.71,79.19,76.35,77.5,78.0,75.42,False
+STU0318,Business Administration,85.78,84.96,78.37,75.79,78.78,76.83,False
+STU0319,Business Administration,74.04,66.77,79.23,75.78,75.05,72.53,False
+STU0320,Business Administration,95.96,92.9,92.05,89.96,91.59,87.82,False
+STU0321,Electrical Engineering,96.81,99.38,93.4,98.78,88.94,88.99,False
+STU0322,Mathematics,77.43,79.73,78.21,83.34,76.37,75.69,False
+STU0323,Electrical Engineering,90.22,93.17,88.04,91.13,88.2,88.13,True
+STU0324,Business Administration,88.95,89.42,87.75,87.23,86.24,81.13,False
+STU0325,Biotechnology,93.98,97.52,87.53,87.26,83.83,82.81,False
+STU0326,Business Administration,83.35,84.15,77.66,77.33,75.69,76.42,False
+STU0327,Business Administration,86.62,89.83,85.44,76.24,83.38,78.47,False
+STU0328,Computer Science,85.11,81.47,83.73,87.1,83.42,82.74,False
+STU0329,Electrical Engineering,80.45,68.45,84.79,82.97,78.8,59.95,False
+STU0330,Civil Engineering,83.45,76.45,85.84,88.26,79.12,85.36,False
+STU0331,Civil Engineering,93.18,89.52,78.14,85.54,84.25,86.13,False
+STU0332,Physics,32.15,27.48,59.7,96.11,90.51,90.68,False
+STU0333,Physics,87.74,89.13,80.91,80.79,81.85,77.43,False
+STU0334,Biotechnology,78.41,42.99,75.85,39.84,76.75,47.92,False
+STU0335,Electrical Engineering,100.0,74.48,91.55,50.86,89.17,62.29,False
+STU0336,Computer Science,84.17,81.09,86.59,87.63,78.83,78.59,False
+STU0337,Mathematics,89.2,85.72,80.92,84.84,78.98,86.68,False
+STU0338,Physics,65.2,71.89,64.84,57.43,62.63,68.57,True
+STU0339,Civil Engineering,85.12,56.12,90.12,57.1,89.08,65.57,False
+STU0340,Mathematics,88.12,90.36,89.3,82.07,85.42,86.43,False
+STU0341,Physics,86.32,85.22,86.72,41.89,79.47,82.38,False
+STU0342,Business Administration,89.43,87.04,80.57,84.29,82.45,80.3,False
+STU0343,Mechanical Engineering,87.68,88.07,77.77,81.28,79.38,82.27,False
+STU0344,Computer Science,94.87,97.28,89.72,93.01,88.68,82.34,False
+STU0345,Mathematics,80.23,82.19,74.6,72.52,76.83,77.9,False
+STU0346,Business Administration,72.26,73.31,73.43,70.12,69.55,66.96,False
+STU0347,Mechanical Engineering,69.18,68.74,75.02,36.4,74.63,75.56,False
+STU0348,Computer Science,77.49,76.5,78.57,79.08,78.15,78.58,False
+STU0349,Physics,92.14,53.06,90.74,88.19,86.44,83.69,False
+STU0350,Electrical Engineering,96.16,91.28,96.56,97.89,90.84,90.07,True
+STU0351,Electrical Engineering,80.88,73.62,83.49,84.05,81.64,81.88,False
+STU0352,Biotechnology,87.31,85.35,86.52,87.29,77.89,80.42,False
+STU0353,Electrical Engineering,84.0,84.99,67.42,73.65,78.39,78.94,False
+STU0354,Physics,83.94,79.84,80.97,35.44,81.2,79.47,False
+STU0355,Biotechnology,75.68,75.6,66.37,68.8,69.98,69.3,False
+STU0356,Electrical Engineering,84.43,88.33,77.92,83.39,78.0,84.19,False
+STU0357,Electrical Engineering,77.33,68.6,75.47,73.46,74.15,51.25,True
+STU0358,Mathematics,73.99,72.33,81.28,86.02,73.26,78.67,False
+STU0359,Business Administration,81.02,84.19,78.89,83.65,74.12,73.46,False
+STU0360,Physics,72.61,77.5,74.34,65.85,73.82,76.57,False
+STU0361,Electrical Engineering,63.48,63.05,70.47,68.17,67.36,58.5,False
+STU0362,Computer Science,83.79,88.47,82.1,83.81,80.1,81.68,False
+STU0363,Physics,96.81,94.97,95.82,52.63,91.24,86.8,False
+STU0364,Mechanical Engineering,76.78,79.95,80.01,88.46,77.54,74.93,False
+STU0365,Mathematics,76.84,72.87,70.33,79.08,72.28,82.25,False
+STU0366,Biotechnology,82.57,83.86,84.58,91.83,80.8,83.61,False
+STU0367,Mechanical Engineering,87.14,58.28,87.6,51.64,78.97,46.07,False
+STU0368,Mathematics,72.16,67.64,77.79,78.94,72.13,71.29,False
+STU0369,Computer Science,90.33,91.81,93.51,91.33,84.7,75.75,False
+STU0370,Civil Engineering,82.9,83.63,82.85,35.63,80.83,77.47,False
+STU0371,Electrical Engineering,89.86,61.58,85.74,91.56,82.33,85.76,False
+STU0372,Biotechnology,82.76,86.88,83.46,81.65,75.28,76.67,False
+STU0373,Business Administration,80.24,88.62,80.47,88.24,84.58,87.51,False
+STU0374,Business Administration,73.54,73.75,73.66,30.23,73.56,73.58,False
+STU0375,Civil Engineering,100.0,100.0,96.96,91.86,94.72,90.97,False
+STU0376,Biotechnology,75.89,81.94,71.04,70.7,72.39,70.89,False
+STU0377,Mechanical Engineering,84.49,58.68,88.36,79.28,83.98,88.37,False
+STU0378,Biotechnology,89.35,81.37,80.17,85.11,84.12,82.85,False
+STU0379,Computer Science,91.5,89.52,91.17,91.04,87.38,55.59,True
+STU0380,Computer Science,89.39,94.48,86.1,85.04,87.26,92.24,True
+STU0381,Biotechnology,95.23,99.54,85.74,87.92,81.58,81.63,False
+STU0382,Mechanical Engineering,70.5,67.46,74.82,74.85,76.56,82.32,False
+STU0383,Mathematics,90.73,85.25,95.81,92.28,84.72,86.9,False
+STU0384,Mechanical Engineering,69.35,66.06,71.06,65.13,70.69,65.22,False
+STU0385,Mechanical Engineering,81.3,75.65,81.64,83.83,76.08,72.23,False
+STU0386,Physics,89.72,87.62,85.14,99.04,83.24,80.02,False
+STU0387,Mechanical Engineering,76.24,77.6,72.58,77.59,76.21,77.5,False
+STU0388,Physics,82.52,41.09,82.99,54.78,80.22,58.59,False
+STU0389,Electrical Engineering,81.53,80.87,80.5,85.08,80.47,82.98,False
+STU0390,Mathematics,87.76,76.33,84.95,81.41,81.34,86.44,True
+STU0391,Physics,81.73,82.55,82.05,82.44,77.12,75.16,False
+STU0392,Computer Science,92.86,55.69,86.48,80.69,83.89,80.0,False
+STU0393,Electrical Engineering,88.7,94.02,86.45,86.41,88.21,90.5,False
+STU0394,Business Administration,80.99,78.14,80.19,79.63,74.52,82.18,False
+STU0395,Mathematics,100.0,93.5,85.26,83.38,86.09,87.28,False
+STU0396,Mechanical Engineering,90.08,86.34,90.89,87.89,90.62,83.98,False
+STU0397,Mechanical Engineering,99.5,100.0,89.17,85.92,93.4,100.0,False
+STU0398,Electrical Engineering,91.48,95.45,79.84,81.94,81.31,74.92,False
+STU0399,Mechanical Engineering,90.79,56.36,82.83,43.27,82.55,49.5,False
+STU0400,Electrical Engineering,95.26,92.2,92.23,93.24,89.23,98.9,False
+STU0401,Mechanical Engineering,71.88,80.33,76.54,80.89,69.5,72.02,True
+STU0402,Mathematics,94.83,87.55,93.19,100.0,92.7,91.5,False
+STU0403,Mathematics,90.85,84.38,86.41,90.63,84.55,86.23,False
+STU0404,Mechanical Engineering,100.0,93.74,92.14,87.09,89.92,67.64,False
+STU0405,Business Administration,89.32,89.69,92.13,89.28,85.66,80.81,False
+STU0406,Biotechnology,96.89,99.52,84.51,84.8,87.81,82.91,False
+STU0407,Biotechnology,91.18,96.63,92.16,96.25,90.79,91.68,False
+STU0408,Physics,87.77,89.17,85.45,79.5,84.0,83.32,False
+STU0409,Biotechnology,87.51,89.87,90.12,92.69,81.05,83.72,False
+STU0410,Biotechnology,86.67,92.03,79.62,83.08,83.6,88.96,False
+STU0411,Computer Science,99.98,99.39,90.52,92.84,85.67,83.18,False
+STU0412,Computer Science,73.0,71.84,79.66,90.01,73.68,73.7,False
+STU0413,Business Administration,91.92,96.52,87.08,83.32,83.93,85.75,False
+STU0414,Physics,90.69,90.15,93.63,96.26,87.83,82.97,False
+STU0415,Civil Engineering,68.4,65.53,77.72,81.34,70.94,71.62,True
+STU0416,Biotechnology,39.13,39.86,46.94,84.19,86.43,88.3,False
+STU0417,Mechanical Engineering,78.17,78.65,82.99,73.41,79.76,79.07,False
+STU0418,Civil Engineering,81.19,52.22,79.74,77.42,77.16,72.42,True
+STU0419,Mathematics,82.64,85.23,77.96,76.42,73.75,73.97,False
+STU0420,Biotechnology,78.05,79.15,76.75,71.52,74.23,77.93,False
+STU0421,Computer Science,92.1,90.23,85.22,83.21,88.0,81.67,False
+STU0422,Physics,81.54,78.41,77.64,72.55,70.67,62.66,False
+STU0423,Physics,75.12,66.06,77.17,75.98,71.83,67.63,False
+STU0424,Civil Engineering,80.33,83.82,82.98,76.82,81.36,76.99,False
+STU0425,Electrical Engineering,78.2,77.53,79.15,83.17,70.61,71.06,False
+STU0426,Business Administration,91.64,93.68,86.88,42.86,89.71,89.18,False
+STU0427,Mathematics,68.07,70.4,74.92,84.97,72.94,70.39,False
+STU0428,Civil Engineering,76.47,78.9,76.08,75.88,73.76,76.78,False
+STU0429,Computer Science,85.05,86.72,79.22,73.15,80.75,75.06,False
+STU0430,Computer Science,78.99,46.0,79.86,51.45,78.04,60.76,True
+STU0431,Mathematics,82.36,79.53,81.9,87.88,76.69,73.06,False
+STU0432,Mathematics,82.39,79.69,81.6,80.27,77.94,52.29,False
+STU0433,Mathematics,92.44,57.2,85.58,45.41,89.96,63.67,True
+STU0434,Mechanical Engineering,90.17,89.45,89.65,93.23,82.17,80.54,True
+STU0435,Mechanical Engineering,88.35,89.82,89.16,81.88,84.23,84.42,False
+STU0436,Civil Engineering,32.47,29.89,48.92,80.83,89.41,87.99,False
+STU0437,Mechanical Engineering,81.44,84.55,80.03,79.29,82.24,85.12,False
+STU0438,Civil Engineering,87.07,90.79,87.83,82.84,80.57,83.61,False
+STU0439,Business Administration,86.52,88.92,85.84,84.51,82.72,80.11,False
+STU0440,Electrical Engineering,89.97,46.83,85.37,81.89,84.92,77.23,False
+STU0441,Computer Science,81.26,85.77,78.56,75.55,78.33,75.82,False
+STU0442,Civil Engineering,83.46,86.59,88.04,89.29,81.69,82.57,False
+STU0443,Biotechnology,80.95,81.21,83.1,78.68,83.56,88.8,False
+STU0444,Business Administration,93.53,100.0,87.43,91.12,86.53,83.78,False
+STU0445,Electrical Engineering,84.41,84.08,89.24,86.73,78.7,80.77,False
+STU0446,Electrical Engineering,93.37,92.03,85.67,81.67,84.49,88.23,False
+STU0447,Business Administration,82.56,82.83,82.4,83.9,77.42,76.14,False
+STU0448,Mechanical Engineering,87.44,86.03,91.39,92.83,82.67,81.02,False
+STU0449,Mathematics,72.34,72.84,78.01,76.91,70.82,78.58,False
+STU0450,Mathematics,88.26,91.93,80.85,85.56,85.22,86.74,False
+STU0451,Computer Science,33.6,29.29,57.53,92.88,88.83,88.06,False
+STU0452,Physics,83.84,48.3,74.66,73.13,77.52,72.75,False
+STU0453,Computer Science,80.75,75.4,83.25,81.48,83.63,89.24,False
+STU0454,Civil Engineering,78.41,77.97,77.1,73.03,73.39,84.77,False
+STU0455,Biotechnology,80.34,71.5,81.99,84.65,79.61,72.07,False
+STU0456,Electrical Engineering,60.28,60.11,69.11,70.26,67.53,61.06,False
+STU0457,Mechanical Engineering,87.8,86.15,83.19,79.1,82.72,91.29,False
+STU0458,Computer Science,70.52,71.63,82.9,79.87,74.64,71.29,False
+STU0459,Biotechnology,77.09,74.64,81.66,76.0,79.44,81.03,False
+STU0460,Computer Science,91.5,90.19,82.78,80.03,84.18,84.47,True
+STU0461,Civil Engineering,74.93,76.82,76.0,75.51,72.75,71.54,False
+STU0462,Civil Engineering,79.67,82.82,82.59,76.16,80.74,49.27,False
+STU0463,Physics,83.93,84.23,78.14,77.94,78.58,81.82,True
+STU0464,Physics,87.1,54.72,85.44,46.16,81.57,53.94,False
+STU0465,Mathematics,90.21,64.66,86.85,82.91,86.03,90.22,False
+STU0466,Biotechnology,74.63,68.62,77.35,77.2,74.46,74.67,False
+STU0467,Business Administration,83.28,87.27,89.45,86.31,85.81,52.3,False
+STU0468,Electrical Engineering,85.75,88.7,89.08,85.96,85.71,84.39,False
+STU0469,Mechanical Engineering,68.1,69.97,82.37,85.8,76.74,76.48,True
+STU0470,Physics,83.43,81.36,87.06,94.91,79.61,84.85,False
+STU0471,Civil Engineering,84.25,86.82,80.68,85.98,81.29,78.97,False
+STU0472,Civil Engineering,70.09,65.44,76.36,49.11,74.74,79.14,False
+STU0473,Mechanical Engineering,85.5,80.44,76.71,72.08,81.38,77.24,False
+STU0474,Electrical Engineering,78.77,81.67,80.75,74.19,76.86,75.59,False
+STU0475,Biotechnology,93.83,95.44,85.55,88.08,86.46,90.85,True
+STU0476,Civil Engineering,82.21,81.92,80.83,78.98,77.42,53.11,False
+STU0477,Business Administration,81.47,83.36,86.88,86.12,84.82,91.5,False
+STU0478,Mechanical Engineering,82.63,74.52,84.28,75.82,79.81,52.28,False
+STU0479,Computer Science,90.56,86.87,87.56,90.65,83.8,82.92,False
+STU0480,Physics,87.9,88.63,77.12,77.61,81.38,85.71,False
+STU0481,Civil Engineering,93.7,95.19,98.51,94.17,91.91,94.26,False
+STU0482,Electrical Engineering,80.87,81.83,80.09,78.94,78.28,73.01,True
+STU0483,Electrical Engineering,82.87,81.09,81.1,87.98,79.93,84.13,False
+STU0484,Biotechnology,82.29,51.75,78.31,78.1,77.26,75.94,False
+STU0485,Business Administration,86.95,79.5,88.63,92.5,82.85,81.72,False
+STU0486,Civil Engineering,100.0,97.1,96.6,96.78,92.29,90.9,False
+STU0487,Physics,100.0,100.0,86.29,97.05,88.66,80.93,False
+STU0488,Physics,81.15,91.43,87.91,90.95,79.59,82.13,False
+STU0489,Mechanical Engineering,56.9,85.06,22.36,17.15,76.43,64.45,False
+STU0490,Biotechnology,81.26,80.88,79.95,77.05,79.22,79.56,False
+STU0491,Physics,81.53,84.47,82.63,79.73,82.83,82.9,False
+STU0492,Civil Engineering,88.42,49.78,81.85,85.96,82.21,75.91,False
+STU0493,Computer Science,83.17,86.97,81.88,85.21,78.69,84.09,False
+STU0494,Mechanical Engineering,95.61,100.0,89.74,93.77,94.58,96.77,True
+STU0495,Biotechnology,80.68,80.75,80.49,74.83,80.19,77.59,False
+STU0496,Physics,64.85,69.66,66.82,62.88,66.7,66.97,False
+STU0497,Mechanical Engineering,81.35,84.57,80.34,77.55,79.16,90.12,False
+STU0498,Business Administration,30.21,30.59,55.3,88.56,89.92,87.81,False
+STU0499,Civil Engineering,86.37,88.16,78.71,77.91,81.98,81.72,False
+STU0500,Electrical Engineering,92.85,96.29,91.19,89.58,85.37,86.63,False
+STU0501,Biotechnology,89.15,89.0,84.98,92.07,82.08,80.37,False
+STU0502,Physics,44.7,43.45,45.84,82.34,95.81,95.3,False
+STU0503,Mechanical Engineering,94.9,93.87,93.19,93.99,87.16,89.7,False
+STU0504,Computer Science,97.34,97.1,93.09,86.44,91.67,93.27,False
+STU0505,Electrical Engineering,75.88,76.08,78.99,86.08,73.74,68.4,False
+STU0506,Electrical Engineering,70.0,28.91,76.05,38.77,73.62,48.8,True
+STU0507,Biotechnology,83.43,43.6,77.82,73.46,74.52,65.9,False
+STU0508,Business Administration,79.27,73.16,70.77,71.92,73.84,67.17,False
+STU0509,Computer Science,83.05,80.58,73.83,69.95,75.24,77.47,False
+STU0510,Electrical Engineering,96.63,96.67,90.51,94.91,90.71,92.07,False
+STU0511,Biotechnology,76.18,52.98,86.49,83.77,82.91,75.35,False
+STU0512,Civil Engineering,74.75,72.15,77.51,86.79,75.76,74.74,False
+STU0513,Business Administration,83.96,80.53,81.76,77.17,82.72,75.62,False
+STU0514,Electrical Engineering,78.98,75.34,82.66,86.16,78.43,87.39,False
+STU0515,Electrical Engineering,89.62,88.7,81.59,82.88,85.65,79.74,False
+STU0516,Mechanical Engineering,91.42,95.75,82.22,91.07,77.81,78.36,False
+STU0517,Computer Science,88.52,61.34,79.29,77.41,85.72,79.66,False
+STU0518,Computer Science,81.11,89.75,84.2,89.37,82.97,78.74,False
+STU0519,Business Administration,86.44,60.29,84.83,82.3,81.84,83.11,False
+STU0520,Mechanical Engineering,85.43,81.84,78.6,83.53,81.59,81.75,False
+STU0521,Business Administration,81.9,73.91,83.65,38.55,80.78,79.5,False
+STU0522,Physics,86.85,91.59,88.23,83.53,82.1,88.37,False
+STU0523,Biotechnology,78.84,56.39,84.24,80.45,79.6,79.07,False
+STU0524,Business Administration,90.88,46.37,99.98,100.0,84.87,77.57,False
+STU0525,Computer Science,62.26,87.38,28.01,26.57,81.78,69.46,False
+STU0526,Civil Engineering,90.1,96.33,80.18,82.81,83.2,81.93,False
+STU0527,Physics,87.3,89.32,83.12,82.37,83.35,90.86,False
+STU0528,Civil Engineering,81.66,82.3,84.66,83.44,80.35,90.86,False
+STU0529,Mathematics,80.3,76.32,82.26,82.01,81.71,74.13,False
+STU0530,Biotechnology,78.36,77.87,84.91,79.29,79.74,79.54,False
+STU0531,Electrical Engineering,80.17,42.45,83.75,52.67,76.07,58.01,False
+STU0532,Mechanical Engineering,82.95,86.05,78.0,82.79,74.1,76.46,False
+STU0533,Computer Science,69.95,73.94,68.73,70.43,72.41,68.16,False
+STU0534,Electrical Engineering,82.47,78.68,78.41,77.87,76.37,79.16,False
+STU0535,Electrical Engineering,90.86,87.83,84.47,81.87,86.05,91.73,False
+STU0536,Biotechnology,64.72,62.12,75.64,78.12,67.68,68.99,False
+STU0537,Business Administration,90.22,85.57,84.63,78.77,86.28,78.19,False
+STU0538,Civil Engineering,100.0,98.81,89.72,85.6,89.38,83.0,False
+STU0539,Biotechnology,85.41,85.94,82.38,82.49,82.87,79.34,False
+STU0540,Mathematics,86.51,88.61,90.54,86.1,79.53,74.67,False
+STU0541,Biotechnology,85.92,85.1,83.81,51.37,85.15,78.95,False
+STU0542,Physics,79.27,75.13,81.21,84.61,75.11,79.87,False
+STU0543,Electrical Engineering,85.93,82.32,80.58,82.78,81.62,85.49,False
+STU0544,Mathematics,73.58,69.8,74.53,72.86,74.96,69.97,False
+STU0545,Civil Engineering,72.27,64.16,78.93,75.7,75.23,53.98,False
+STU0546,Mechanical Engineering,100.0,100.0,91.35,89.65,83.18,81.55,False
+STU0547,Mechanical Engineering,71.42,75.67,78.0,80.18,73.02,73.93,False
+STU0548,Computer Science,95.64,96.41,85.72,81.92,84.1,87.26,False
+STU0549,Physics,88.52,86.54,87.75,54.51,84.51,87.08,False
+STU0550,Mechanical Engineering,61.93,85.7,23.04,24.33,81.91,68.29,False
+STU0551,Mathematics,90.0,86.86,86.23,83.42,88.94,87.96,False
+STU0552,Mathematics,73.42,74.37,71.95,65.37,78.8,82.81,False
+STU0553,Civil Engineering,82.09,80.23,82.01,81.61,81.48,81.54,False
+STU0554,Physics,90.94,56.81,87.96,52.27,84.25,52.86,False
+STU0555,Physics,100.0,58.76,100.0,61.84,91.43,66.9,False
+STU0556,Physics,81.71,83.1,88.38,76.21,83.1,83.75,False
+STU0557,Civil Engineering,88.81,60.68,92.85,53.91,89.35,61.9,False
+STU0558,Electrical Engineering,90.68,92.98,91.09,88.1,88.6,84.92,False
+STU0559,Computer Science,88.47,86.99,86.16,85.53,80.15,47.21,False
+STU0560,Mathematics,76.28,74.23,85.67,87.05,75.83,78.7,False
+STU0561,Mathematics,36.91,37.14,53.29,86.47,94.05,96.99,False
+STU0562,Business Administration,75.44,76.24,76.03,74.84,74.92,74.37,False
+STU0563,Computer Science,72.29,73.87,72.72,67.46,69.4,72.31,False
+STU0564,Mathematics,83.67,82.02,85.95,84.45,83.59,86.99,False
+STU0565,Electrical Engineering,77.71,82.92,84.11,82.59,76.33,82.25,False
+STU0566,Business Administration,87.57,84.43,75.54,73.75,84.21,91.1,False
+STU0567,Biotechnology,78.42,79.65,79.62,79.19,78.65,80.43,False
+STU0568,Mechanical Engineering,88.65,81.81,78.65,83.62,77.74,82.68,False
+STU0569,Computer Science,75.73,71.71,78.34,78.43,75.62,77.07,False
+STU0570,Computer Science,87.08,88.74,87.34,87.98,83.48,78.72,False
+STU0571,Physics,86.16,85.46,81.13,73.37,80.04,74.95,False
+STU0572,Physics,89.53,88.48,84.15,84.6,85.23,92.72,True
+STU0573,Civil Engineering,87.51,88.26,89.46,91.07,85.94,86.26,False
+STU0574,Civil Engineering,86.78,84.49,84.48,78.08,84.65,84.72,False
+STU0575,Civil Engineering,44.19,40.15,54.0,87.29,95.31,93.5,False
+STU0576,Electrical Engineering,98.57,100.0,90.22,91.12,87.91,87.51,False
+STU0577,Business Administration,84.25,84.38,79.72,81.97,82.69,84.8,True
+STU0578,Electrical Engineering,80.93,76.04,83.45,83.44,78.63,85.83,False
+STU0579,Business Administration,71.31,41.92,71.59,32.53,72.82,53.42,True
+STU0580,Civil Engineering,57.81,89.19,25.1,25.14,79.92,66.1,False
+STU0581,Biotechnology,42.93,38.76,50.52,83.15,86.04,87.0,False
+STU0582,Physics,86.18,87.96,79.71,74.84,81.36,50.83,True
+STU0583,Mechanical Engineering,91.37,100.0,87.79,95.86,87.94,92.64,True
+STU0584,Computer Science,73.63,76.74,75.37,77.03,81.36,82.97,False
+STU0585,Business Administration,73.39,73.07,74.11,78.02,73.24,70.18,False
+STU0586,Computer Science,61.48,88.34,24.87,18.97,81.49,68.1,False
+STU0587,Mechanical Engineering,86.91,93.21,81.85,82.53,79.91,83.01,False
+STU0588,Mathematics,95.75,69.13,88.28,82.7,86.03,81.9,False
+STU0589,Civil Engineering,82.12,81.56,89.7,87.84,85.55,68.47,False
+STU0590,Business Administration,88.66,94.37,83.54,79.76,83.91,83.34,False
+STU0591,Mathematics,99.35,97.75,94.08,92.43,87.83,92.38,True
+STU0592,Mechanical Engineering,89.9,91.4,89.07,84.43,86.78,82.02,False
+STU0593,Civil Engineering,91.07,50.77,84.31,37.35,85.22,64.12,False
+STU0594,Computer Science,77.74,42.27,79.26,37.2,79.32,55.56,False
+STU0595,Civil Engineering,100.0,100.0,90.06,99.2,89.48,94.95,False
+STU0596,Mechanical Engineering,81.43,78.9,72.35,72.24,79.22,60.37,False
+STU0597,Physics,83.46,81.99,80.39,82.74,80.64,83.17,False
+STU0598,Electrical Engineering,100.0,100.0,89.48,85.41,88.66,78.21,False
+STU0599,Mechanical Engineering,82.36,79.72,82.3,81.78,80.35,86.94,False
+STU0600,Computer Science,87.15,86.0,82.8,87.34,83.31,83.99,True
+STU0601,Mechanical Engineering,81.87,78.49,84.62,91.57,80.98,82.59,False
+STU0602,Mechanical Engineering,74.25,71.42,75.09,76.34,74.89,80.76,False
+STU0603,Mechanical Engineering,64.04,86.41,33.22,34.3,84.18,70.66,False
+STU0604,Biotechnology,74.2,80.96,76.93,73.95,72.19,71.9,False
+STU0605,Physics,84.09,80.67,77.22,82.79,78.94,77.18,False
+STU0606,Mathematics,82.7,89.87,83.63,84.14,81.45,86.8,False
+STU0607,Physics,78.46,80.94,80.14,82.51,70.11,74.83,True
+STU0608,Physics,81.69,87.6,83.53,54.83,87.24,79.25,False
+STU0609,Civil Engineering,82.22,77.6,79.18,80.28,76.42,77.83,False
+STU0610,Civil Engineering,80.5,49.63,82.67,41.01,83.85,59.8,False
+STU0611,Biotechnology,92.68,97.04,82.32,82.51,82.78,77.92,False
+STU0612,Electrical Engineering,87.63,88.18,80.16,75.55,83.29,79.06,False
+STU0613,Business Administration,82.24,56.87,82.2,41.29,80.8,50.57,True
+STU0614,Physics,100.0,98.7,90.94,92.7,88.65,82.23,False
+STU0615,Mechanical Engineering,86.18,85.85,89.66,56.25,82.82,68.38,False
+STU0616,Mathematics,74.5,78.28,78.44,41.57,76.73,77.59,False
+STU0617,Physics,72.99,68.9,73.8,80.24,73.47,72.72,False
+STU0618,Business Administration,61.63,87.42,22.5,24.15,82.77,70.01,False
+STU0619,Electrical Engineering,89.65,90.83,87.58,86.17,83.84,83.62,False
+STU0620,Electrical Engineering,100.0,100.0,90.33,90.46,89.33,88.23,False
+STU0621,Mechanical Engineering,79.67,57.65,81.19,44.22,81.26,50.82,True
+STU0622,Electrical Engineering,78.89,81.87,80.03,91.89,75.94,72.56,False
+STU0623,Biotechnology,85.94,82.96,83.68,89.37,81.78,79.27,False
+STU0624,Business Administration,78.85,79.05,75.47,71.72,71.14,39.74,False
+STU0625,Mechanical Engineering,75.74,76.83,79.97,70.48,79.35,83.28,False
+STU0626,Business Administration,78.29,47.7,71.58,37.77,72.22,41.11,True
+STU0627,Mathematics,43.92,39.58,56.44,88.33,92.52,94.56,False
+STU0628,Computer Science,85.84,87.47,83.24,81.49,82.38,86.86,True
+STU0629,Computer Science,87.42,86.36,80.08,76.94,80.39,79.71,False
+STU0630,Physics,32.18,36.9,45.01,81.13,92.99,90.25,False
+STU0631,Biotechnology,87.77,86.16,83.26,76.65,80.78,77.23,False
+STU0632,Business Administration,88.68,93.99,81.14,75.93,85.21,84.89,True
+STU0633,Physics,96.59,98.48,86.24,84.06,88.03,82.59,False
+STU0634,Business Administration,84.1,82.11,80.0,71.38,83.93,84.99,False
+STU0635,Business Administration,87.32,95.38,82.07,75.46,80.74,81.45,False
+STU0636,Mechanical Engineering,86.7,91.37,84.6,81.35,81.81,85.68,False
+STU0637,Mathematics,73.79,75.27,76.63,83.29,74.16,67.98,False
+STU0638,Mathematics,87.22,88.13,77.3,81.66,76.17,74.91,True
+STU0639,Electrical Engineering,72.04,74.44,77.31,81.82,70.88,72.16,False
+STU0640,Biotechnology,81.14,78.2,83.46,85.14,83.2,82.18,False
+STU0641,Biotechnology,96.74,92.16,82.44,77.14,86.74,58.03,False
+STU0642,Computer Science,86.93,88.99,76.08,75.8,80.48,74.83,False
+STU0643,Mechanical Engineering,83.21,92.09,87.27,85.63,83.6,79.78,False
+STU0644,Business Administration,78.77,67.13,84.01,79.43,80.54,75.38,False
+STU0645,Business Administration,72.7,79.62,75.67,72.01,76.3,74.33,False
+STU0646,Biotechnology,37.79,33.95,50.8,82.37,92.02,89.84,False
+STU0647,Electrical Engineering,80.76,79.0,77.68,81.4,78.57,80.92,False
+STU0648,Mathematics,85.81,87.16,84.23,77.84,83.28,62.79,False
+STU0649,Civil Engineering,92.46,95.39,90.29,62.76,90.89,81.99,False
+STU0650,Mechanical Engineering,90.62,86.12,85.4,90.31,84.07,80.94,False
+STU0651,Computer Science,84.57,50.05,84.49,53.82,83.8,55.74,False
+STU0652,Physics,77.45,52.08,78.98,73.25,77.15,78.04,False
+STU0653,Biotechnology,72.36,69.78,73.25,76.04,77.09,78.27,False
+STU0654,Civil Engineering,71.19,71.57,72.54,72.22,74.04,81.34,False
+STU0655,Mechanical Engineering,70.15,69.24,68.15,66.88,67.64,65.38,False
+STU0656,Computer Science,78.76,81.76,77.85,74.17,78.64,81.54,False
+STU0657,Mechanical Engineering,88.92,82.25,86.09,86.23,83.97,83.31,False
+STU0658,Computer Science,77.4,69.21,77.15,80.53,77.9,76.76,False
+STU0659,Business Administration,85.02,87.53,85.97,81.9,79.78,82.62,False
+STU0660,Mechanical Engineering,81.41,78.13,79.91,78.66,80.22,79.83,False
+STU0661,Mechanical Engineering,76.0,51.8,70.0,36.15,71.36,52.32,False
+STU0662,Electrical Engineering,92.02,87.53,90.86,78.53,83.95,87.4,False
+STU0663,Biotechnology,62.35,93.99,30.31,28.75,86.25,73.34,False
+STU0664,Civil Engineering,88.73,91.27,84.95,86.91,84.37,87.97,False
+STU0665,Mechanical Engineering,92.08,49.95,88.26,77.51,86.76,80.74,False
+STU0666,Biotechnology,70.54,71.52,78.85,85.62,73.77,74.18,False
+STU0667,Civil Engineering,92.31,91.91,91.0,57.68,91.88,88.93,False
+STU0668,Mechanical Engineering,74.49,50.47,79.12,49.01,73.89,49.31,False
+STU0669,Biotechnology,59.97,88.66,22.76,24.45,87.38,76.03,False
+STU0670,Physics,75.18,75.18,76.28,68.25,73.86,55.96,False
+STU0671,Business Administration,86.6,47.02,89.1,57.34,84.34,51.07,False
+STU0672,Mechanical Engineering,78.91,84.41,79.64,83.74,76.1,81.82,False
+STU0673,Electrical Engineering,77.07,70.2,71.83,73.92,76.9,75.99,False
+STU0674,Business Administration,81.1,78.03,83.6,87.53,76.72,80.62,False
+STU0675,Physics,79.69,76.59,72.5,69.59,71.87,76.67,False
+STU0676,Physics,86.1,83.81,80.13,77.9,78.82,79.76,False
+STU0677,Physics,83.86,79.63,83.86,85.32,79.42,83.67,False
+STU0678,Mathematics,88.45,96.65,80.1,78.63,83.19,92.73,False
+STU0679,Business Administration,83.14,81.94,83.01,84.6,80.79,80.28,True
+STU0680,Biotechnology,81.97,83.72,77.44,75.23,79.94,84.89,False
+STU0681,Biotechnology,99.61,100.0,88.01,92.4,89.83,84.41,False
+STU0682,Biotechnology,82.95,84.2,76.96,78.84,79.3,78.59,False
+STU0683,Biotechnology,87.1,91.05,82.24,73.88,79.64,78.06,False
+STU0684,Mechanical Engineering,88.84,83.56,79.77,43.25,80.88,76.69,False
+STU0685,Physics,72.26,67.46,73.63,73.79,73.01,49.38,False
+STU0686,Computer Science,84.43,89.34,83.98,84.98,82.6,75.66,False
+STU0687,Civil Engineering,76.78,75.66,79.71,81.08,79.81,86.52,False
+STU0688,Civil Engineering,83.25,83.3,78.27,78.15,82.03,88.69,False
+STU0689,Physics,90.04,65.31,78.5,78.39,81.13,81.57,True
+STU0690,Computer Science,34.62,35.69,57.95,94.35,89.46,89.38,False
+STU0691,Civil Engineering,81.21,73.83,77.96,81.83,79.32,54.64,False
+STU0692,Electrical Engineering,71.98,74.97,78.15,69.85,77.21,76.29,False
+STU0693,Computer Science,94.18,94.95,89.09,48.44,86.3,85.5,False
+STU0694,Mechanical Engineering,89.3,91.67,87.41,83.73,85.9,85.74,False
+STU0695,Civil Engineering,88.38,56.28,81.59,75.0,85.93,83.39,False
+STU0696,Physics,81.72,80.16,78.29,75.92,81.39,85.98,False
+STU0697,Civil Engineering,78.97,82.48,86.45,84.9,76.07,43.31,False
+STU0698,Physics,76.27,71.8,76.76,29.38,75.83,73.45,False
+STU0699,Biotechnology,74.41,68.74,71.6,68.35,66.48,40.31,False
+STU0700,Mathematics,80.01,79.19,87.44,83.7,80.32,82.64,False
+STU0701,Mathematics,73.74,71.51,79.98,78.71,77.91,77.46,False
+STU0702,Biotechnology,86.43,89.43,84.82,85.72,81.53,78.5,False
+STU0703,Biotechnology,85.57,87.74,82.45,83.28,79.64,76.65,False
+STU0704,Mechanical Engineering,94.91,96.73,82.85,89.27,87.1,89.67,False
+STU0705,Biotechnology,85.9,88.68,78.18,82.59,83.04,77.46,False
+STU0706,Computer Science,90.38,87.09,87.16,53.84,86.55,78.83,False
+STU0707,Biotechnology,92.55,89.18,84.76,90.46,82.65,81.74,False
+STU0708,Biotechnology,77.13,79.35,75.25,73.44,76.6,76.86,False
+STU0709,Mathematics,76.0,43.23,72.06,71.47,71.5,74.13,False
+STU0710,Biotechnology,89.3,89.61,85.23,86.31,84.09,85.21,True
+STU0711,Electrical Engineering,61.82,58.18,68.47,69.78,70.62,70.94,True
+STU0712,Electrical Engineering,82.56,78.47,77.33,85.83,76.78,82.17,False
+STU0713,Business Administration,78.29,78.01,73.83,70.25,77.3,76.66,False
+STU0714,Civil Engineering,93.02,100.0,78.04,75.96,79.01,77.58,False
+STU0715,Electrical Engineering,75.53,72.88,77.96,75.61,80.8,83.16,False
+STU0716,Civil Engineering,90.51,91.68,87.75,91.22,85.13,88.16,False
+STU0717,Business Administration,86.55,83.27,90.25,59.66,84.6,72.0,True
+STU0718,Mechanical Engineering,77.65,81.96,78.46,78.66,75.08,70.22,False
+STU0719,Biotechnology,74.27,65.0,72.71,67.59,74.68,72.9,False
+STU0720,Electrical Engineering,88.47,51.44,87.12,87.2,86.14,77.35,False
+STU0721,Electrical Engineering,84.26,81.6,73.9,77.34,76.67,78.12,False
+STU0722,Civil Engineering,84.77,86.8,86.56,90.05,83.55,61.04,False
+STU0723,Computer Science,89.0,89.82,87.54,90.12,81.62,86.17,False
+STU0724,Business Administration,61.58,84.71,33.67,32.94,77.66,66.92,False
+STU0725,Biotechnology,96.52,98.3,90.29,91.13,90.07,87.05,False
+STU0726,Physics,73.78,70.49,77.71,74.73,80.23,77.8,False
+STU0727,Electrical Engineering,66.0,91.52,25.43,25.82,84.22,71.23,False
+STU0728,Business Administration,79.25,76.03,81.66,86.03,78.74,76.24,False
+STU0729,Business Administration,75.81,73.83,74.27,73.51,75.95,73.04,False
+STU0730,Biotechnology,72.94,75.46,81.4,89.4,76.92,77.86,False
+STU0731,Business Administration,97.95,97.81,97.14,91.61,92.02,91.43,False
+STU0732,Mathematics,85.86,81.45,83.22,79.36,82.29,80.3,False
+STU0733,Mathematics,96.09,91.91,83.85,88.33,84.95,82.01,False
+STU0734,Computer Science,79.04,73.61,82.53,86.05,78.37,72.2,False
+STU0735,Electrical Engineering,55.41,79.67,28.75,21.62,79.54,67.66,False
+STU0736,Biotechnology,72.43,68.34,77.42,72.94,68.92,73.22,False
+STU0737,Business Administration,77.17,70.15,78.73,82.0,74.46,79.37,False
+STU0738,Civil Engineering,75.06,79.69,77.34,80.45,73.4,66.54,False
+STU0739,Mechanical Engineering,76.68,70.05,80.22,51.22,69.39,62.11,False
+STU0740,Business Administration,88.43,92.65,79.06,87.28,80.25,84.61,False
+STU0741,Biotechnology,82.48,88.43,80.54,77.74,80.44,89.24,False
+STU0742,Computer Science,75.21,66.16,81.64,76.56,75.38,53.73,False
+STU0743,Business Administration,85.22,79.32,82.44,80.85,84.62,84.28,False
+STU0744,Physics,90.35,88.4,89.46,89.89,83.67,91.93,False
+STU0745,Business Administration,85.28,93.68,88.12,80.19,82.3,74.81,False
+STU0746,Physics,78.49,81.68,75.42,78.76,80.82,78.21,False
+STU0747,Electrical Engineering,93.04,90.06,89.84,96.1,88.46,89.05,True
+STU0748,Computer Science,79.61,79.02,75.76,72.89,74.68,81.19,True
+STU0749,Biotechnology,88.3,89.56,81.83,73.88,82.54,87.31,False
+STU0750,Mechanical Engineering,62.78,93.16,31.86,27.21,76.99,66.39,False
+STU0751,Computer Science,89.15,92.73,80.29,77.39,79.39,85.22,False
+STU0752,Mechanical Engineering,83.36,84.59,87.32,84.92,81.42,82.39,False
+STU0753,Physics,75.68,73.93,83.65,84.87,73.9,70.03,False
+STU0754,Mathematics,88.2,89.93,89.33,90.08,90.58,89.88,False
+STU0755,Electrical Engineering,87.64,87.68,83.76,76.79,84.49,82.7,False
+STU0756,Business Administration,97.68,72.69,91.71,63.27,89.51,65.85,False
+STU0757,Electrical Engineering,65.67,64.63,73.49,78.79,67.67,61.32,False
+STU0758,Mechanical Engineering,84.42,90.01,79.42,84.19,82.99,84.7,False
+STU0759,Physics,83.29,52.65,83.37,78.98,80.93,76.15,False
+STU0760,Mathematics,86.79,87.05,85.63,88.33,85.03,81.73,False
+STU0761,Electrical Engineering,78.35,38.0,70.59,71.97,74.35,77.29,False
+STU0762,Electrical Engineering,76.89,74.22,73.85,72.06,76.82,75.5,False
+STU0763,Mathematics,79.84,78.59,77.48,76.75,79.82,83.87,False
+STU0764,Civil Engineering,81.8,85.11,84.14,86.64,86.24,87.19,False
+STU0765,Civil Engineering,72.56,68.18,80.54,85.33,76.52,75.87,True
+STU0766,Civil Engineering,38.72,39.98,47.97,80.42,93.21,94.45,False
+STU0767,Civil Engineering,77.23,78.45,76.87,83.15,72.54,78.9,True
+STU0768,Business Administration,78.01,73.73,77.98,44.09,75.33,79.76,False
+STU0769,Computer Science,78.23,81.37,72.05,74.93,71.96,73.91,False
+STU0770,Civil Engineering,83.61,81.25,83.16,87.2,79.46,82.68,False
+STU0771,Civil Engineering,92.53,100.0,91.81,92.1,92.64,89.6,False
+STU0772,Electrical Engineering,71.51,65.13,81.54,79.52,77.82,83.23,False
+STU0773,Electrical Engineering,82.65,79.72,78.48,30.57,84.0,93.43,False
+STU0774,Civil Engineering,90.28,61.0,85.55,52.0,84.74,61.03,False
+STU0775,Electrical Engineering,81.29,79.06,81.16,85.92,79.64,81.25,False
+STU0776,Physics,100.0,100.0,98.1,100.0,92.25,87.23,False
+STU0777,Business Administration,79.77,75.01,77.79,76.12,79.16,45.68,False
+STU0778,Business Administration,79.6,46.2,77.27,34.48,78.15,51.02,True
+STU0779,Electrical Engineering,82.75,85.07,78.65,76.86,73.79,75.75,False
+STU0780,Physics,60.78,83.69,28.46,28.42,78.0,65.45,False
+STU0781,Computer Science,81.18,80.52,76.7,81.92,78.05,79.55,False
+STU0782,Business Administration,91.52,88.62,84.23,85.04,86.74,90.95,False
+STU0783,Mechanical Engineering,78.43,80.52,72.92,69.54,76.26,75.2,False
+STU0784,Mathematics,93.24,93.4,85.92,82.9,81.52,78.83,False
+STU0785,Civil Engineering,67.97,65.57,75.05,72.1,71.48,73.32,False
+STU0786,Electrical Engineering,79.9,72.38,75.75,68.46,75.62,74.26,False
+STU0787,Computer Science,92.71,96.49,93.39,99.09,84.9,84.65,False
+STU0788,Mathematics,80.36,85.27,83.88,83.46,82.46,83.91,False
+STU0789,Civil Engineering,85.86,87.12,87.26,89.75,88.62,90.41,False
+STU0790,Electrical Engineering,85.38,85.43,83.02,77.57,79.31,71.72,False
+STU0791,Mathematics,97.83,100.0,94.53,94.39,90.61,94.02,False
+STU0792,Computer Science,90.5,89.69,92.34,89.33,84.01,83.03,False
+STU0793,Civil Engineering,90.26,96.23,85.4,91.07,80.74,80.92,False
+STU0794,Mechanical Engineering,76.8,75.31,79.46,81.95,80.27,87.07,False
+STU0795,Mechanical Engineering,78.39,77.47,86.33,44.04,79.78,84.92,False
+STU0796,Computer Science,85.86,75.36,85.21,84.33,84.57,82.85,False
+STU0797,Mechanical Engineering,81.57,55.81,79.37,81.24,80.16,81.07,False
+STU0798,Physics,88.81,93.22,84.93,79.61,86.62,87.59,True
+STU0799,Civil Engineering,100.0,100.0,88.75,87.72,89.94,91.06,True
+STU0800,Physics,90.58,62.82,90.64,62.65,85.65,57.58,False
+STU0801,Electrical Engineering,85.88,82.78,85.87,81.33,80.73,85.52,False
+STU0802,Mathematics,65.52,59.74,71.24,72.3,67.7,65.79,False
+STU0803,Computer Science,58.22,85.88,28.35,29.26,83.99,71.13,False
+STU0804,Computer Science,82.09,79.26,81.3,81.64,84.06,86.69,False
+STU0805,Computer Science,91.04,93.95,87.34,82.08,81.7,72.92,False
+STU0806,Physics,84.39,55.45,78.59,51.39,76.8,53.31,False
+STU0807,Biotechnology,63.47,63.34,73.4,73.93,68.61,63.32,False
+STU0808,Biotechnology,68.0,29.44,68.79,64.55,70.77,68.44,False
+STU0809,Physics,78.7,78.87,81.86,86.22,79.53,83.09,False
+STU0810,Electrical Engineering,87.49,53.48,88.38,86.99,88.73,86.99,False
+STU0811,Biotechnology,80.57,79.4,84.56,89.15,75.95,87.21,False
+STU0812,Business Administration,92.0,93.07,89.43,90.46,84.94,86.15,False
+STU0813,Business Administration,72.24,43.7,70.0,24.88,76.95,58.67,False
+STU0814,Biotechnology,85.14,87.0,90.06,95.01,84.67,79.43,False
+STU0815,Civil Engineering,75.42,76.22,75.67,80.06,69.7,64.23,False
+STU0816,Computer Science,78.86,48.6,79.67,76.87,75.53,79.24,False
+STU0817,Computer Science,74.52,48.62,73.59,66.82,73.73,76.85,False
+STU0818,Business Administration,80.61,85.2,80.43,84.31,76.33,73.61,False
+STU0819,Business Administration,78.88,76.07,78.09,81.63,78.21,72.05,False
+STU0820,Biotechnology,88.69,91.62,77.25,82.05,84.52,79.0,False
+STU0821,Business Administration,74.2,76.4,75.16,75.25,72.48,73.29,False
+STU0822,Mechanical Engineering,56.91,83.25,34.78,27.37,84.39,73.39,False
+STU0823,Electrical Engineering,81.65,87.43,82.83,78.42,82.3,83.97,False
+STU0824,Civil Engineering,96.89,96.73,91.69,89.69,94.35,90.72,False
+STU0825,Physics,86.29,80.64,86.16,89.8,86.96,81.61,False
+STU0826,Business Administration,88.24,92.02,82.16,78.45,79.97,83.33,False
+STU0827,Biotechnology,81.8,43.01,77.89,38.92,82.06,59.86,True
+STU0828,Biotechnology,85.48,88.54,80.74,75.43,81.99,77.14,False
+STU0829,Electrical Engineering,89.32,87.26,83.66,81.19,85.16,82.26,False
+STU0830,Physics,72.01,68.02,80.82,37.0,72.65,71.9,False
+STU0831,Biotechnology,90.97,90.61,87.18,78.98,86.04,84.35,False
+STU0832,Mathematics,85.26,87.35,72.07,74.65,78.16,80.43,False
+STU0833,Biotechnology,95.06,73.01,89.43,90.93,83.48,89.11,False
+STU0834,Business Administration,84.62,45.49,83.7,78.84,82.99,88.77,False
+STU0835,Computer Science,74.22,74.56,83.05,80.77,77.4,78.53,False
+STU0836,Business Administration,85.63,85.94,86.05,73.68,82.95,88.18,False
+STU0837,Mechanical Engineering,82.49,89.39,83.19,82.96,80.51,74.98,False
+STU0838,Business Administration,94.2,90.52,79.65,80.39,83.38,84.47,False
+STU0839,Biotechnology,85.61,51.86,76.45,65.64,82.3,83.69,False
+STU0840,Business Administration,82.82,85.06,84.29,89.01,77.78,70.63,False
+STU0841,Electrical Engineering,69.94,74.14,74.95,76.32,75.87,75.51,False
+STU0842,Computer Science,75.94,74.72,79.64,43.39,79.99,81.41,False
+STU0843,Biotechnology,70.6,66.8,70.26,65.43,73.57,77.71,False
+STU0844,Biotechnology,100.0,95.71,91.1,94.03,90.19,65.23,False
+STU0845,Civil Engineering,81.51,53.55,88.0,41.78,81.83,48.42,False
+STU0846,Biotechnology,85.83,86.88,94.59,93.9,91.61,87.39,False
+STU0847,Mathematics,84.73,93.31,84.63,41.94,80.64,83.46,False
+STU0848,Business Administration,92.51,92.55,86.89,81.03,86.46,81.97,False
+STU0849,Computer Science,86.66,84.58,83.31,86.13,83.53,81.9,False
+STU0850,Mathematics,96.93,99.53,80.77,79.46,86.13,97.33,False
+STU0851,Civil Engineering,81.98,79.05,88.13,86.14,80.45,83.43,False
+STU0852,Biotechnology,83.51,86.59,83.45,82.68,84.09,86.18,False
+STU0853,Physics,86.41,78.91,89.6,40.76,81.81,79.86,False
+STU0854,Electrical Engineering,87.84,89.43,90.86,96.48,81.76,79.23,False
+STU0855,Business Administration,84.93,88.82,78.98,76.54,78.66,83.08,False
+STU0856,Computer Science,81.77,80.06,83.15,80.16,85.06,57.22,False
+STU0857,Physics,95.69,100.0,88.89,78.83,86.97,88.76,False
+STU0858,Computer Science,72.1,66.82,79.68,40.25,77.08,78.55,False
+STU0859,Business Administration,71.73,71.01,69.25,76.01,68.68,65.11,False
+STU0860,Electrical Engineering,91.45,89.72,99.17,100.0,92.79,95.66,False
+STU0861,Computer Science,87.48,87.24,81.09,76.97,82.15,84.19,False
+STU0862,Civil Engineering,84.53,85.1,85.6,86.23,84.74,87.82,False
+STU0863,Physics,78.68,74.3,70.03,67.63,73.97,74.23,False
+STU0864,Mechanical Engineering,83.06,81.63,76.02,75.83,75.29,71.96,False
+STU0865,Electrical Engineering,75.68,78.19,80.16,85.96,79.12,82.42,False
+STU0866,Mechanical Engineering,76.66,72.68,81.37,50.25,74.79,68.84,False
+STU0867,Computer Science,88.3,97.39,87.91,86.73,86.58,91.25,False
+STU0868,Mechanical Engineering,81.63,73.32,82.32,84.51,75.93,72.49,False
+STU0869,Business Administration,88.39,91.53,83.92,82.09,85.39,82.92,False
+STU0870,Mathematics,86.79,84.12,82.67,85.77,77.22,74.25,False
+STU0871,Biotechnology,95.83,55.24,87.99,51.69,86.07,53.45,False
+STU0872,Mathematics,100.0,100.0,94.26,96.15,92.85,91.0,False
+STU0873,Biotechnology,85.41,85.73,78.76,76.21,76.31,73.15,False
+STU0874,Civil Engineering,64.75,90.96,23.94,20.99,86.0,74.29,False
+STU0875,Physics,97.77,100.0,86.55,86.04,83.92,84.84,False
+STU0876,Mechanical Engineering,84.6,83.71,84.3,47.53,83.96,84.58,False
+STU0877,Biotechnology,89.92,65.01,89.95,45.09,86.95,69.08,False
+STU0878,Computer Science,84.26,82.91,78.11,76.08,76.42,76.7,False
+STU0879,Mathematics,80.11,80.25,78.52,69.99,73.03,66.21,False
+STU0880,Computer Science,77.3,82.87,81.2,84.37,75.57,77.33,False
+STU0881,Mechanical Engineering,82.78,81.08,77.66,75.56,81.41,79.63,False
+STU0882,Civil Engineering,95.41,60.0,84.29,44.57,86.93,56.35,False
+STU0883,Biotechnology,80.23,76.36,79.2,86.47,76.67,75.17,False
+STU0884,Computer Science,84.74,79.95,87.18,86.33,84.93,88.77,False
+STU0885,Electrical Engineering,89.92,86.51,85.73,90.27,81.49,78.27,False
+STU0886,Electrical Engineering,94.4,91.77,89.26,83.15,87.51,89.9,False
+STU0887,Biotechnology,90.77,93.45,86.75,87.68,79.48,76.95,False
+STU0888,Physics,98.14,91.09,86.36,76.27,88.51,87.5,False
+STU0889,Business Administration,100.0,100.0,90.09,97.29,84.17,84.36,False
+STU0890,Business Administration,75.1,76.64,86.39,96.88,81.21,83.65,False
+STU0891,Electrical Engineering,86.8,58.89,86.07,77.85,84.55,82.34,False
+STU0892,Mathematics,95.61,97.32,84.68,77.35,87.6,87.62,False
+STU0893,Computer Science,55.42,78.17,34.39,32.0,77.04,65.52,False
+STU0894,Mechanical Engineering,85.88,78.67,81.46,81.3,80.6,81.63,False
+STU0895,Mechanical Engineering,30.61,27.53,59.5,92.37,86.97,84.19,False
+STU0896,Electrical Engineering,88.3,61.31,81.89,46.81,85.24,53.89,True
+STU0897,Civil Engineering,95.47,100.0,87.03,92.27,87.18,92.81,False
+STU0898,Physics,87.48,95.16,85.59,85.31,85.15,80.96,False
+STU0899,Biotechnology,79.2,49.95,73.54,41.35,71.09,43.15,True
+STU0900,Civil Engineering,86.73,91.07,85.52,85.28,82.49,83.52,False
+STU0901,Mechanical Engineering,82.47,88.86,80.94,82.1,80.07,82.73,False
+STU0902,Biotechnology,88.63,86.45,86.05,84.36,85.47,59.84,False
+STU0903,Electrical Engineering,98.78,93.92,82.72,81.57,83.81,87.37,False
+STU0904,Physics,77.33,78.28,69.14,62.4,75.55,78.41,False
+STU0905,Civil Engineering,86.9,87.73,80.76,83.26,80.76,81.94,False
+STU0906,Business Administration,72.04,76.72,72.54,72.29,71.58,71.95,False
+STU0907,Physics,93.57,65.94,85.56,43.51,88.1,59.89,False
+STU0908,Electrical Engineering,77.28,77.48,81.28,82.77,77.4,77.8,False
+STU0909,Civil Engineering,87.07,87.06,75.39,70.04,82.12,78.88,False
+STU0910,Business Administration,80.61,79.17,81.37,79.48,78.96,77.83,False
+STU0911,Electrical Engineering,77.05,78.93,80.27,83.08,77.34,80.8,False
+STU0912,Computer Science,87.58,85.63,84.08,84.37,82.74,84.62,False
+STU0913,Electrical Engineering,57.54,87.46,22.52,24.43,81.35,69.54,False
+STU0914,Computer Science,84.81,84.65,81.3,81.2,81.96,82.39,True
+STU0915,Biotechnology,85.93,88.45,84.74,89.85,81.82,79.22,False
+STU0916,Computer Science,79.38,79.05,70.87,69.46,73.45,77.03,False
+STU0917,Electrical Engineering,90.76,88.72,87.69,92.05,85.59,88.59,False
+STU0918,Physics,81.7,79.97,76.58,81.84,76.84,79.36,False
+STU0919,Business Administration,74.43,74.32,78.32,74.47,75.32,78.82,False
+STU0920,Biotechnology,77.55,77.47,79.69,79.94,74.06,74.74,False
+STU0921,Biotechnology,90.22,93.75,88.01,89.44,86.72,88.11,False
+STU0922,Electrical Engineering,86.37,96.89,87.98,85.14,84.81,82.01,False
+STU0923,Biotechnology,90.54,67.94,91.22,85.8,87.84,86.84,False
+STU0924,Mechanical Engineering,79.65,77.8,74.23,71.57,76.74,86.53,False
+STU0925,Biotechnology,76.3,75.13,82.14,76.01,77.2,79.45,False
+STU0926,Biotechnology,83.18,89.46,80.99,80.41,78.96,84.1,True
+STU0927,Physics,75.17,73.78,78.44,75.81,76.0,73.83,False
+STU0928,Physics,89.69,88.63,85.73,87.46,84.83,86.8,False
+STU0929,Computer Science,85.47,86.04,77.57,82.71,75.38,71.29,False
+STU0930,Electrical Engineering,84.2,79.13,80.5,83.09,82.47,63.69,False
+STU0931,Business Administration,79.76,82.04,79.37,78.89,77.78,76.56,False
+STU0932,Electrical Engineering,76.51,42.68,80.1,34.64,75.5,53.03,False
+STU0933,Business Administration,58.77,88.95,23.55,19.45,86.03,73.99,False
+STU0934,Mathematics,77.16,67.15,77.79,78.08,77.66,45.0,False
+STU0935,Electrical Engineering,90.71,94.82,86.42,86.41,83.97,89.5,False
+STU0936,Physics,86.44,89.95,86.85,87.64,82.53,84.13,False
+STU0937,Physics,87.08,83.91,81.67,86.54,79.97,77.06,False
+STU0938,Physics,82.61,78.69,77.08,70.17,82.96,82.56,False
+STU0939,Computer Science,84.73,83.92,81.57,80.19,83.14,84.43,False
+STU0940,Electrical Engineering,84.72,86.53,80.08,79.49,80.12,79.86,False
+STU0941,Computer Science,87.62,88.32,81.3,85.65,76.61,81.01,False
+STU0942,Computer Science,87.48,97.26,79.45,75.92,88.59,87.66,False
+STU0943,Computer Science,93.94,92.06,89.01,59.36,85.32,86.7,False
+STU0944,Civil Engineering,85.52,78.46,80.1,77.48,77.37,74.7,False
+STU0945,Computer Science,95.77,96.76,89.58,87.68,89.5,81.74,False
+STU0946,Electrical Engineering,65.33,63.8,71.97,68.96,70.0,68.78,False
+STU0947,Physics,89.59,88.75,83.01,72.84,81.72,81.12,False
+STU0948,Physics,79.09,78.41,74.81,69.95,80.26,78.98,False
+STU0949,Physics,79.76,72.22,72.25,81.03,73.03,67.65,False
+STU0950,Computer Science,85.58,85.92,88.04,82.98,84.29,81.36,False
+STU0951,Biotechnology,73.31,47.79,73.27,25.64,74.87,53.14,True
+STU0952,Biotechnology,92.44,69.15,92.97,51.04,88.74,56.1,False
+STU0953,Mechanical Engineering,90.0,97.28,90.57,82.76,81.87,79.02,False
+STU0954,Physics,89.52,85.65,83.38,41.88,81.98,82.3,False
+STU0955,Civil Engineering,88.18,89.98,90.56,92.38,88.29,70.17,False
+STU0956,Physics,82.93,81.0,85.42,82.67,82.38,78.75,False
+STU0957,Computer Science,82.12,50.76,80.74,43.21,83.68,59.11,False
+STU0958,Biotechnology,86.63,83.28,83.66,86.12,83.54,83.19,False
+STU0959,Mechanical Engineering,76.76,81.54,72.94,76.73,75.62,78.0,False
+STU0960,Physics,57.42,83.94,27.0,26.5,77.1,65.49,False
+STU0961,Business Administration,77.19,81.3,76.79,81.38,75.29,74.24,False
+STU0962,Computer Science,81.98,78.55,79.95,90.57,78.01,80.88,False
+STU0963,Mechanical Engineering,85.88,84.2,87.23,87.19,81.92,81.12,False
+STU0964,Electrical Engineering,77.23,68.9,78.63,79.43,79.25,79.29,False
+STU0965,Computer Science,94.21,58.82,83.67,83.1,90.34,93.42,False
+STU0966,Computer Science,77.18,72.91,76.73,71.04,78.62,78.46,False
+STU0967,Physics,90.31,59.21,89.67,47.78,90.82,58.84,False
+STU0968,Physics,87.14,87.2,87.33,88.41,86.46,81.96,False
+STU0969,Business Administration,90.47,94.19,73.31,38.67,73.32,67.36,False
+STU0970,Physics,80.88,77.65,79.67,78.97,77.2,83.44,False
+STU0971,Biotechnology,86.92,86.8,86.07,83.96,80.68,82.78,False
+STU0972,Computer Science,88.93,89.14,84.06,88.92,78.81,73.69,False
+STU0973,Biotechnology,79.24,78.65,82.01,80.99,72.81,72.55,False
+STU0974,Computer Science,84.56,88.7,81.84,85.34,81.39,81.76,False
+STU0975,Mathematics,84.35,86.29,74.91,75.26,78.14,80.23,True
+STU0976,Electrical Engineering,74.52,71.43,75.63,77.41,69.94,66.63,False
+STU0977,Mechanical Engineering,91.2,95.68,90.39,87.06,86.48,85.52,False
+STU0978,Electrical Engineering,88.64,81.9,78.74,74.15,80.18,77.41,False
+STU0979,Biotechnology,87.78,88.8,86.4,88.27,85.03,92.59,True
+STU0980,Mathematics,82.11,82.14,77.52,41.44,77.13,71.73,False
+STU0981,Business Administration,75.23,77.88,76.69,83.03,76.7,82.39,False
+STU0982,Mechanical Engineering,70.46,73.72,71.52,72.54,71.76,72.74,False
+STU0983,Physics,89.08,87.94,86.02,92.18,82.68,87.91,False
+STU0984,Mathematics,90.0,85.03,86.95,50.49,82.29,80.96,False
+STU0985,Civil Engineering,80.84,80.5,79.57,87.81,80.62,78.34,False
+STU0986,Business Administration,67.49,65.16,71.65,71.67,75.33,73.86,False
+STU0987,Physics,69.35,71.57,73.17,72.57,71.1,68.0,False
+STU0988,Civil Engineering,87.36,87.98,82.0,80.83,84.63,82.71,False
+STU0989,Computer Science,82.73,86.51,83.62,85.4,77.96,77.76,False
+STU0990,Mechanical Engineering,88.4,45.79,86.08,86.39,87.01,80.36,False
+STU0991,Business Administration,85.83,88.83,91.55,92.57,80.82,88.91,False
+STU0992,Physics,81.33,85.76,73.83,72.43,72.9,72.74,False
+STU0993,Biotechnology,77.5,70.89,71.08,66.19,73.85,72.78,False
+STU0994,Business Administration,83.55,90.74,77.96,79.89,75.93,72.91,False
+STU0995,Electrical Engineering,90.71,92.64,86.88,87.45,82.31,80.97,False
+STU0996,Civil Engineering,72.14,70.11,73.26,76.27,71.87,72.94,False
+STU0997,Computer Science,81.62,81.21,84.97,91.76,79.48,89.17,False
+STU0998,Electrical Engineering,83.57,84.23,78.91,79.44,75.34,79.05,False
+STU0999,Business Administration,80.12,89.5,78.74,71.68,78.48,74.5,True
+STU1000,Physics,90.43,88.76,80.24,84.0,85.53,88.95,False

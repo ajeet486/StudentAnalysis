@@ -1,0 +1,28 @@
+# Environment variables
+.env
+**/.env
+
+# Python
+__pycache__/
+**/__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+.venv/
+env/
+
+# Testing & coverage
+.pytest_cache/
+**/.pytest_cache/
+.coverage
+htmlcov/
+
+# Trained model artifacts (generated locally)
+models/artifacts/*.joblib
+**/models/artifacts/*.joblib
+
+# IDE
+.vscode/
+.idea/
